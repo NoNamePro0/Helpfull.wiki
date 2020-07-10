@@ -1,5 +1,3 @@
-# Hash
-
 > It calculate text/files to hash. It use some popular methods of algorithm. Hash is a way, to encrypt something. For example passwords, to save it in the Database.
 
 ## Examples
