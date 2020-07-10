@@ -13,5 +13,5 @@ string Hash = Helpfull.Hash.CalculateMD5(Text);
 
 A file hashing is easy too. You just need a filename which you give to the Method as a String Parameter: `Helpfull.Hash.CalculateMD5File`
 ```csharp
-string Hash = Helpfull.Hash.CalculateMD5("C://Users//John Doe//Documents//example.pdf");
+string Hash = Helpfull.Hash.CalculateMD5File("C://Users//John Doe//Documents//example.pdf");
 ```
