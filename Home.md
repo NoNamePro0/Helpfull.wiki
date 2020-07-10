@@ -1,4 +1,4 @@
 Welcome to the helpfull wiki from Helpfull!
 
-## Index
-- **Hash** - Examples - [Code](https://github.com/NoNamePro0/Helpfull/blob/master/Helpfull/Hash.cs)
+## Features of Helpfull
+- **Hash** - [Examples](https://github.com/NoNamePro0/Helpfull/wiki/Hash#examples) - [Code](https://github.com/NoNamePro0/Helpfull/blob/master/Helpfull/Hash.cs)
